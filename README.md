@@ -1,15 +1,14 @@
-<p>
-  <img src="https://github.com/user-attachments/assets/c1264791-f990-4cdc-9ab7-a3c84de27ff5" height="80"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/b281133a-5df0-4006-b813-661405731151#gh-light-mode-only" height="80"/>
-  <img src="https://github.com/user-attachments/assets/aa120a74-d6c3-43e2-8de0-d3a46a194647#gh-dark-mode-only" height="80"/>
-</p>
+<img width="398" height="114" alt="image" src="https://github.com/user-attachments/assets/b33636b2-3661-48a1-80ca-1fa536c3dd2a" />
+
+<img src="https://github.com/user-attachments/assets/b281133a-5df0-4006-b813-661405731151#gh-light-mode-only" height="80"/>
+
+<img src="https://github.com/user-attachments/assets/aa120a74-d6c3-43e2-8de0-d3a46a194647#gh-dark-mode-only" height="80"/>
 
 ---
 
-# Workshop: MapLibre GL JS voor Dummies
+# Workshop: Kennismaking webkaarten met MapLibre
 
-https://talks.osgeo.org/foss4gnl-2025/talk/8PVQLR/
+https://osgeo.nl/0_events/beginnersdag/#kennismaking-webkaarten-met-maplibre
 
 We gaan een simpele self-hosted kaart maken met een wandelroute.
 
